@@ -1,0 +1,47 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #000033;
+    overflow: hidden;
+    font-family: sans-serif;
+}
+
+#game-container {
+    width: 400px;
+    height: 600px;
+    background-color: #000066;
+    border: 5px solid #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+#aviao {
+    position: absolute;
+    bottom: 10px;
+    left: 180px;
+    font-size: 40px;
+    user-select: none;
+    cursor: grab;
+    transition: left 0.1s linear;
+}
+
+.ovni {
+    position: absolute;
+    top: 0;
+    width: 30px;
+    height: 30px;
+    font-size: 30px;
+    color: #00ff00;
+    user-select: none;
+}
+
+#score {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #fff;
+    font-size: 20px;
+}
